@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>For My Sister ❤️</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Segoe UI;
+background:linear-gradient(135deg,black,gray);
+color:white;
+overflow-x:hidden;
+text-align:center;
+}
+
+/* pages */
+
+.page{
+display:none;
+min-height:100vh;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+}
+
+.active{
+display:flex;
+}
+
+/* intro page */
+
+h1{
+font-size:50px;
+text-shadow:0 0 20px pink;
+}
+
+.nextBtn{
+padding:12px 30px;
+border:none;
+background:white;
+color:#ff4d88;
+font-size:18px;
+border-radius:10px;
+cursor:pointer;
+margin-top:30px;
+}
+
+/* game buttons */
+
+.btn{
+padding:12px 30px;
+font-size:18px;
+border:none;
+border-radius:10px;
+margin:10px;
+cursor:pointer;
+}
+
+.yes{
+background:#ff4da6;
+color:white;
+}
+
+.no{
+background:#ff4da6;
+color:white;
+position:absolute;
+}
+
+/* message */
+
+#result{
+margin-top:30px;
+font-size:28px;
+opacity:0;
+transition:1s;
+}
+
+/* album */
+
+.album{
+margin-top:40px;
+}
+
+.album img{
+width:200px;
+margin:15px;
+border-radius:10px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.album img:hover{
+transform:scale(1.1);
+}
+
+/* popup */
+
+.popup{
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.8);
+justify-content:center;
+align-items:center;
+flex-direction:column;
+}
+
+.popup img{
+width:400px;
+border-radius:10px;
+}
+
+.popupText{
+margin-top:20px;
+font-size:22px;
+}
+
+.close{
+margin-top:20px;
+cursor:pointer;
+background:white;
+color:black;
+padding:10px 20px;
+border-radius:10px;
+}
+
+/* hearts */
+
+.heart{
+position:absolute;
+font-size:25px;
+animation:float 5s linear infinite;
+}
+
+@keyframes float{
+0%{transform:translateY(0);opacity:1;}
+100%{transform:translateY(-800px);opacity:0;}
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 INTRO -->
+
+<div class="page active" id="page1">
+
+<h1>For Sandhiya</h1>
+
+<p>
+என் பேரன்பின் சொந்தக்காரிக்கு, <BR></BR>
+
+பிடிவாதக்காரி என்றும் சொல்லலாம் <br>
+
+நீ என் தங்கச்சி மட்டும் இல்ல… 
+என் வாழ்க்கையில் எனக்கு கிடைத்த மிகப் பெரிய சந்தோஷம்.<br>
+
+என் வாழ்க்கையில் எத்தனை பேர் வந்தாலும்
+என் மனசுக்கு நெருக்கமானவள் நீ தான். அது எப்பொழுதும் மாறாது.<br>
+
+நீ என் கூட கடைசி வரைக்கும் இருக்கணும்…
+என்னோட வாழ்க்கை முழுக்க.<br>
+
+நான் நம்புற ஒரு விஷயம் நீதான்
+என்னை விட்டுட்டு ஒருநாளும் போயிடாத.<br>
+
+உன்னை விட்டா எனக்கு யாரும் இல்ல.<br>
+என்னை பாத்துக்கொள்ள
+கோடி பேர் இருந்தாலும்
+அவங்க யாரும் உன்னை மாதிரி
+என்னை புரிஞ்சுக்கவும்
+என்னை கவனிக்கவும் முடியாது.<br>
+
+நீ தான் என் நிம்மதி,<br>
+நீ தான் என் தைரியம்,<br>
+நீ தான் என் உண்மையான நண்பி.<br>
+
+நான் எவ்வளவு பெரியவனாக ஆனாலும்
+ஒரு விஷயம் மட்டும் மாறாது —<br>
+உன் மீது எனக்கு பாசம் மற்றும் நேசம் என்றும் மாறாது.<br>
+
+நீ எப்போதும் என் கூடவே இருக்கணும்…
+அது தான் என் வாழ்க்கையில் எனக்கு வேண்டிய
+மிகப் பெரிய விஷயம். ❤️<br>
+
+தாய் தந்தை தான் முக்கியம் என்று நினைத்தேன் மாற்றிவிட்டாய் <br>
+
+நண்பர்கள் தான் சந்தோசம் என்று நினைத்தேன் மாற்றிவிட்டாய் <br>
+
+உன்னை பார்த்து மட்டும் உண்மை சிரிப்பை பழகினேன் <br>
+
+ஆனால் உன்னை பார்த்து பொய்யான கண்ணீர் விட்டது இல்லை.<br>
+
+என் அளவில்லா அன்பிற்க்கு நீ ஒருத்தியே இளவரசி 
+
+இப்படிக்கு உன்னை நன்கு அறிந்த மனிதன் <br>
+
+ஹேமந்த் சுந்தர்
+</p>
+
+<button class="nextBtn" onclick="nextPage()">Next →</button>
+
+</div>
+
+
+<!-- PAGE 2 GAME -->
+
+<div class="page" id="page2">
+
+<h1>Small Question 😌</h1>
+
+<h2>unakku enna paakanum nu thonuchuna koopduviya ?</h2>
+
+<button class="btn yes" onclick="yesClicked()">Yes ❤️</button>
+
+<button class="btn no" id="noBtn">No 😒</button>
+
+<div id="result">
+
+😂 Antha bayam irukkanum!  
+Ne "No" touch pannuvanu theriyum...  
+Epdi en idea? 😎❤️
+ seri seri pona pothunu vidraaaa poi photes paaru😜
+</div>
+
+<br><br><br>
+
+<h1>touch the Image to get a content</h1>
+
+
+
+
+
+
+
+<!-- album -->
+
+<div class="album">
+
+<img src="my fvrt.jpeg"
+onclick="openPopup(this,'Enakku rombha Pidicha Photo . one of myy fvrttttt image, Because enakku usual ah ve Barathanatiyam adravangala rombha pudikkum. unakkum pudikkumndrathala illa usual aave enakku rombha pudikkum athukaga dhaaa naa yearly once mahapallipuram poven atha paakurathukkagave. so unakkum athula interest irukkunu recent ah dhaa theriya vanthuchuuuu❤️. barathanatiyam aaduravanga rombha innocent ah irupanga rombha sensitive and respectfull ah irupanga. en kannukku apdi dhaa therithuu intha image. athanala annaiku unta keatta ne classical dance laam poi irukkiyanu. but enakku neenga classical dancer dhan mam . im a biggest fan of youuuuuuuu <3')">
+
+<img src="innocent one.jpeg"
+onclick="openPopup(this,'unna school padikkura appo unnoda school la vanthu unna paakama poitta 😂 athukku sorry atha ippo paathutten🤣 ✨')">
+
+<img src="Screenshot 2026-03-12 152859.png"
+onclick="openPopup(this,'nambha edutha first image nga and but naanum nerla paakura appo laam photo edukkanum nu nenaippa but shy naala apdiye poiduven 🤣 💖')">
+
+<img src="her fvrt.jpeg"
+onclick="openPopup(this,'ennoda time dha na unakku kodukkura periya gift nu enakku nalla therium athanala dhaa intha maari gift kodutha but unakkunu oru aasa kandippa irukkum antha aasaya ne keatta dha enakku therium illana oru kalathula enakke theriya varum appo na kandippa atha neravethuven mam💯')">
+
+<img src="Screenshot 2026-03-12 153122.png"
+onclick="openPopup(this,'Niceeeeee pictureeee ngaaaaaa 💖')">
+
+<img src="final emotions.jpeg"
+onclick="openPopup(this,'intha image dhaaaa inime ennoda vazhkaikku santhosamana image because whenever see this image i will smile even na rombbhaa kastama irunthalum sari rombha worst phase la irunthalum sari. ippo naa onnu soldraaaa neraya per vazhakaikku naa medicine ah irunthu irukken but ennakku neenga mattum dhan medicine mam 💯 antha alavukku solla mudiyatha pasam unga mela . ye nu keatta solla theriyathu 😂💖 because enakke theriyathu😂')">  
+
+<img src="aesthetic.jpeg"
+onclick="openPopup(this,'unta irunthu naa ethir paakurathulam en kitta urimaya irukkanum avlodhan 💖 ne enta keppa la ungalukku ethachum asa laam irukka nu. unmayave enna aasana enakku pudichavanga enkitta urimaya enna venum naalum thayanagama kekkanum appo naa rombhaa happy ah iruppa. ungala vitta kekkavum yarum illa athnala dhaan🤣💯. so ethuva irunthalum thayangama kekkanum, ennala mudinja naa kandippa pannuven. ennala mudiyalana na uyiroda illanu artham which means na kandippa pannuven. life ah easy ah eduthukonga . eppome unga kooda iruppen. neenga thittunalum, morachalum, othachalum, adichalum, pudichalum naa thiruppi unta dhaa varuvaaaa because vera option illa. ippo nee yosippa appo vera option iruntha anga poveenglanu. appadi oru option ehh kedayathu neenga dhan ore option 🤣 so anyy wayyyy my love is always yours. itha neeye nenachalum maatha mudiyathuuu thangameyyyyyy.....')">
+
+
+<br><br><br><br><br>
+
+<!-- FINAL PAGE -->
+
+<a href="demo.html" style="padding: 20px; background-color: red; color: white;border-radius: 15px;">Click Here To go Out</a> 
+</div>
+
+</div>
+
+
+
+
+
+
+<!-- POPUP -->
+
+<div class="popup" id="popup">
+
+<img id="popupImg">
+
+<div class="popupText" id="popupText"></div>
+
+<div class="close" onclick="closePopup()">Close</div>
+
+</div>
+
+
+
+
+<script>
+
+/* page navigation */
+
+function nextPage(){
+
+document.getElementById("page1").classList.remove("active");
+document.getElementById("page2").classList.add("active");
+
+}
+
+/* yes button */
+
+function yesClicked(){
+
+let r=document.getElementById("result");
+
+r.style.opacity="1";
+
+createHeart();
+
+}
+
+/* running NO button */
+
+let noBtn=document.getElementById("noBtn");
+
+document.addEventListener("mousemove",function(e){
+
+let rect=noBtn.getBoundingClientRect();
+
+if(
+e.clientX > rect.left-50 &&
+e.clientX < rect.right+50 &&
+e.clientY > rect.top-50 &&
+e.clientY < rect.bottom+50
+){
+
+noBtn.style.left=Math.random()*window.innerWidth+"px";
+noBtn.style.top=Math.random()*window.innerHeight+"px";
+
+}
+
+});
+
+
+/* popup album */
+
+function openPopup(img,text){
+
+document.getElementById("popup").style.display="flex";
+
+document.getElementById("popupImg").src=img.src;
+
+document.getElementById("popupText").innerText=text;
+
+}
+
+function closePopup(){
+
+document.getElementById("popup").style.display="none";
+
+}
+
+
+/* hearts animation */
+
+function createHeart(){
+
+setInterval(()=>{
+
+let heart=document.createElement("div");
+
+heart.classList.add("heart");
+
+heart.innerHTML="❤️";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.bottom="0px";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},5000)
+
+},300)
+
+}
+
+</script>
+
+</body>
+</html>
